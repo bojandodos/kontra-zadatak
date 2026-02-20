@@ -1,0 +1,117 @@
+/*!***************************************************************************************************************************************************************************************************************************************************!*\
+  !*** css ./node_modules/css-loader/dist/cjs.js??ruleSet[1].rules[4].use[1]!./node_modules/postcss-loader/dist/cjs.js??ruleSet[1].rules[4].use[2]!./node_modules/sass-loader/dist/cjs.js??ruleSet[1].rules[4].use[3]!./src/jokes-block/style.scss ***!
+  \***************************************************************************************************************************************************************************************************************************************************/
+/**
+ * The following styles get applied both on the front of your site
+ * and in the editor.
+ *
+ * Replace them with your own styles or remove the file completely.
+ */
+.jokes-start-screen {
+  display: flex;
+  justify-content: center;
+}
+button {
+  border: none;
+  border-radius: 0 !important;
+  font-weight: 600 !important;
+  font-size: 16px;
+}
+.jokes-block {
+  flex-direction: column;
+  justify-content: center;
+}
+.jokes-block-filter {
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: center;
+}
+.jokes-block-filter button {
+  margin-left: 10px;
+}
+.jokes-filter {
+  width: 200px;
+  border: none;
+  background-color: #f7ecde;
+  padding-right: 10px;
+  padding-top: 7px;
+  padding-bottom: 7px;
+  text-transform: capitalize;
+}
+.jokes-filter:hover {
+  cursor: pointer;
+}
+.jokes-filter option {
+  font-weight: 500;
+  background-color: #f7ecde;
+  text-transform: capitalize;
+}
+.jokes-list {
+  display: flex;
+  flex-flow: wrap;
+  justify-content: space-between;
+  max-width: 1000px;
+  margin: 0 auto;
+  width: 100%;
+  padding: 0;
+}
+.jokes-list div {
+  box-sizing: border-box;
+  list-style-type: none;
+  width: 49%;
+  background-color: #f7ecde;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 2%;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 40px 20px;
+  text-align: center;
+}
+.jokes-list div h3 {
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  font-size: 12px;
+  font-family: "Lato", sans-serif;
+  font-weight: 900;
+  position: relative;
+}
+.jokes-list div h3::before {
+  content: "";
+  position: absolute;
+  right: -18px;
+  top: 3px;
+  width: 10px;
+  height: 10px;
+  background-color: #000;
+  border-radius: 50%;
+}
+.jokes-list div em {
+  margin-top: 5px;
+}
+.jokes-list p {
+  font-size: 16px;
+  font-family: "Lato", sans-serif;
+  font-weight: 900;
+  margin: 0;
+}
+.buttons-row {
+  display: flex;
+  justify-content: center;
+}
+.fetch-more-jokes-btn {
+  margin-left: 10px;
+}
+.reset-jokes-btn {
+  opacity: 60%;
+  transition: all 0.4s ease;
+}
+.reset-jokes-btn:hover {
+  opacity: 100%;
+}
+@media only screen and (max-width: 600px) {
+  .jokes-list div {
+    width: 100%;
+  }
+}
